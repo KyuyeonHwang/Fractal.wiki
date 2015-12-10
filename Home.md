@@ -1,6 +1,6 @@
 # Fractal: Flexible Recurrent ArChitecture TrAining Library
 
-Fractal is a C++ library for online training of unidirectional RNNs. The library is written in C++ and CUDA and runs on NVIDIA GPUs.
+Fractal is a C++ library for online training and testing of unidirectional RNNs. The library is written in C++ and CUDA and runs on NVIDIA GPUs.
 
 Fractal supports very flexible network design by adapting a graph-based layered structure. Complex networks such as LSTM can be represented by connecting basic layers.
 
