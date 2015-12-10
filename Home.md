@@ -8,7 +8,7 @@ The main purpose of Fractal is to train unidirectional RNNs for online applicati
 
 The graph-based generalization of RNNs and parallelization algorithm is based on [1]. The online CTC algorithm is described in [2].
 
-### References:
+### References
 
 [1] Kyuyeon Hwang and Wonyong Sung. "Single stream parallelization of generalized LSTM-like RNNs on a GPU." _ICASSP 2015_.
 
