@@ -8,6 +8,9 @@ The main purpose of Fractal is to train unidirectional RNNs for online applicati
 
 The graph-based generalization of RNNs and parallelization algorithm is based on [1]. The online CTC algorithm is described in [2].
 
+### License
+Apache License 2.0
+
 ### Note
 
 Fractal is written by Kyuyeon Hwang during his Ph.D. at Signal Processing Systems Lab., Seoul National University (advisor: Prof. Wonyong Sung).
