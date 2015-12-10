@@ -10,7 +10,7 @@ The graph-based generalization of RNNs and parallelization algorithm is based on
 
 ### Note
 
-Fractal is written by Kyuyeon Hwang during his Ph.D. at Signal Processing Systems Lab., Seoul National University (advisor: Wonyong Sung).
+Fractal is written by Kyuyeon Hwang during his Ph.D. at Signal Processing Systems Lab., Seoul National University (advisor: Prof. Wonyong Sung).
 
 ### References
 
